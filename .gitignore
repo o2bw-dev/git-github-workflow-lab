@@ -1,3 +1,4 @@
 .env
 *.log
 secrets.txt
+test-secret.txt
