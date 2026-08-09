@@ -1,4 +1,4 @@
-# Git & GitHub Workflow Lab
+# Git & GitHub DevOps Lab
 
 ## Git Branching
 This section was created on a feature branch.
