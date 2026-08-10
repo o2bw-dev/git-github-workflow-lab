@@ -7,3 +7,4 @@ Project workflow: main version
 Commit best practices
 Clone workflow practice
 Pull Request workflow practice
+Ruleset protection test
