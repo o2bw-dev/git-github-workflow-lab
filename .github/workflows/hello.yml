@@ -13,3 +13,12 @@ jobs:
 
       - name: Say Hello
         run: echo "Hello DevOps!"
+
+      - name: Check Secret
+        run: |
+          if [ -n "${{ secrets.DEVOPS_TRAINING_SECRET }}" ]; then
+            echo "Secret is available"
+          else
+            echo "Secret is missing"
+            exit 1
+          fi
